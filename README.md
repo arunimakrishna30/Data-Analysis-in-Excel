@@ -1,7 +1,7 @@
 # Data Analysis in Excel
 ## Assignment 1: Data Exploration
 - Data exploration in Excel.
-- Used Excel functions.
+- Used Excel functions such as SUM, COUNT, AVERAGE, MIN, MAX, IF, SUMIF, COUNTIF, LEFT, RIGHT and MID.
 
 ## Assignment 2: Data Cleaning and Transformation
 - Data cleaning and transformation in Excel.
